@@ -24,7 +24,8 @@ describe("Common Cypress and Chai Assertions with POM", () => {
   });
 
   it("TC02 - verifies true and false boolean assertions", () => {
-    expect(true).to.be.true;
+    const a=true;
+    expect(a).to.be.true;
     expect(false).to.be.false;
   });
 

@@ -24,8 +24,13 @@ describe("DOM Element Assertions with POM", () => {
   });
 
   it("TC03 - verifies login form controls are enabled", () => {
-    loginPage.usernameInput().should("be.enabled");
+     
+    // Timeout: waits up to 5 seconds for the element to become enabled
+    loginPage.usernameInput().should("be.enabled", { timeout: 5000 });
+   // loginPage.usernameInput().should("be.enabled");
     loginPage.passwordInput().should("be.enabled");
+     // Fixed wait: waits for 2 seconds
+    cy.wait(2000);
     loginPage.loginButton().should("be.enabled");
   });
 

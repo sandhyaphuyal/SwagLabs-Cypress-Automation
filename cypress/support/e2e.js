@@ -30,8 +30,8 @@ for (const command of ["visit", "click", "type", "clear", "reload"]) {
   });
 }
 
-Cypress.on("fail", (error, runnable) => {
-  const testTitle = runnable.title.replace(/[^a-zA-Z0-9_-]/g, "_");
-  cy.screenshot(`failure-${testTitle}`, { capture: "fullPage" });
-  throw error;
-});
+// Cypress.on("fail", (error, runnable) => {
+//   const testTitle = runnable.title.replace(/[^a-zA-Z0-9_-]/g, "_");
+//   cy.screenshot(`failure-${testTitle}`, { capture: "fullPage" });
+//   throw error;
+// });
