@@ -40,6 +40,7 @@ describe("Inventory Page - Cart Badge Increment", () => {
     .then((text) => {
       let afterCount = parseInt(text.trim());
       expect(afterCount - beforeCount).to.equal(1);
+      cy.wait(1000); // Wait for 1 second to observe the change in cart count
     });
 });
 
